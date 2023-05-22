@@ -20,8 +20,9 @@ return _WorldSpaceCameraPos + linearDepth * rayDir;
 3. 有相机位置就能算出交点世界坐标。
 4. 最后把交点从世界转到UV坐标。
 
-## UE部分源码
+## UE部分源码参考
 Engine\Source\Runtime\Renderer\Private\LightShaftRendering.cpp
+
 Engine\Shaders\Private\LightShaftShader.usf
 
 UE实现主要分为4个部分
