@@ -1,5 +1,12 @@
+# 效果预览
+[![Path FX]()](https://onedrive.live.com/embed?cid=41A7953B88DE463A&resid=41a7953b88de463a%2111742&authkey=AKZDguL_qLvQv-Q)
+
 # 难点
 路径宽度有纹理坐标的变化而不是纯色，因此必须要生成三角网格，而保证三角网格在任意路径点的作用下不交叉和拐角的平滑网格与纹理过渡是个难以解决的问题。
+
+一个拐角纹理过渡失败和网格交叉的案例：  
+![图片](https://github.com/Magic0Conch/ShaderCraft/assets/53852904/18a404e9-3d4f-4f5a-93a0-59178f7da09f)
+
 
 # 实现过程
 1. 定义平面。
@@ -8,7 +15,7 @@
 4. 曲面细分。
 5. 三角化。  
 6. uv映射。  
-7. 纹理和动画：
+7. 纹理和动画:  
 A、贴图  
 B、程序化纹理(sdf函数)  
 
